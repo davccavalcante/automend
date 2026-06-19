@@ -1,0 +1,259 @@
+{
+  "name": "@takk/automend",
+  "version": "1.0.0",
+  "description": "AutoMend: self-healing and drift recovery for Massive Intelligence (IM) agents and non-human entities (NHEs), the auto-pilot recovery layer for agent runs. A zero-runtime-dependency, TypeScript-first library that scores output confidence, detects ungrounded claims with GSAR-style typed grounding, monitors behavioral drift against a learned baseline, and orchestrates a recovery action (rollback, retry with adjusted guardrails, escalate, or ask a human) the moment an agent leaves the expected path. Determinism is by policy: AutoMend does not call a model, it scores the grounding signals and evidence you feed it and turns detect, decide, act into a deterministic, auditable, repeatable loop with a tamper-evident hash-chained audit trail. Framework-agnostic via interceptors, an MCP tool-error bridge, and a node-free core that runs in Node, edge runtimes, and the browser, with optional peers @takk/keymesh, @takk/modelchain, @takk/behavioralai, @takk/noeticos, @takk/racs, @takk/gaptime, @takk/krikos, @takk/mcpcustoms, @takk/alkaline, @takk/tokenforecast and @takk/agenticstash.",
+  "keywords": [
+    "self-healing",
+    "drift-recovery",
+    "hallucination-detection",
+    "hallucination-recovery",
+    "typed-grounding",
+    "confidence-scoring",
+    "agent-reliability",
+    "recovery-orchestration",
+    "human-escalation",
+    "audit-trail",
+    "compliance",
+    "drift-detection",
+    "guardrails",
+    "agents",
+    "mcp",
+    "edge",
+    "openai",
+    "anthropic",
+    "llm",
+    "zero-dependency",
+    "typescript"
+  ],
+  "homepage": "https://github.com/davccavalcante/automend",
+  "bugs": {
+    "url": "https://github.com/davccavalcante/automend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davccavalcante/automend.git"
+  },
+  "license": "Apache-2.0",
+  "author": {
+    "name": "David C Cavalcante",
+    "email": "davcavalcante@proton.me",
+    "url": "https://takk.ag"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./confidence": {
+      "import": {
+        "types": "./dist/confidence/index.d.ts",
+        "default": "./dist/confidence/index.js"
+      },
+      "require": {
+        "types": "./dist/confidence/index.d.cts",
+        "default": "./dist/confidence/index.cjs"
+      }
+    },
+    "./detectors": {
+      "import": {
+        "types": "./dist/detectors/index.d.ts",
+        "default": "./dist/detectors/index.js"
+      },
+      "require": {
+        "types": "./dist/detectors/index.d.cts",
+        "default": "./dist/detectors/index.cjs"
+      }
+    },
+    "./grounding": {
+      "import": {
+        "types": "./dist/grounding/index.d.ts",
+        "default": "./dist/grounding/index.js"
+      },
+      "require": {
+        "types": "./dist/grounding/index.d.cts",
+        "default": "./dist/grounding/index.cjs"
+      }
+    },
+    "./drift": {
+      "import": {
+        "types": "./dist/drift/index.d.ts",
+        "default": "./dist/drift/index.js"
+      },
+      "require": {
+        "types": "./dist/drift/index.d.cts",
+        "default": "./dist/drift/index.cjs"
+      }
+    },
+    "./recovery": {
+      "import": {
+        "types": "./dist/recovery/index.d.ts",
+        "default": "./dist/recovery/index.js"
+      },
+      "require": {
+        "types": "./dist/recovery/index.d.cts",
+        "default": "./dist/recovery/index.cjs"
+      }
+    },
+    "./escalation": {
+      "import": {
+        "types": "./dist/escalation/index.d.ts",
+        "default": "./dist/escalation/index.js"
+      },
+      "require": {
+        "types": "./dist/escalation/index.d.cts",
+        "default": "./dist/escalation/index.cjs"
+      }
+    },
+    "./audit": {
+      "import": {
+        "types": "./dist/audit/index.d.ts",
+        "default": "./dist/audit/index.js"
+      },
+      "require": {
+        "types": "./dist/audit/index.d.cts",
+        "default": "./dist/audit/index.cjs"
+      }
+    },
+    "./interceptors": {
+      "import": {
+        "types": "./dist/interceptors/index.d.ts",
+        "default": "./dist/interceptors/index.js"
+      },
+      "require": {
+        "types": "./dist/interceptors/index.d.cts",
+        "default": "./dist/interceptors/index.cjs"
+      }
+    },
+    "./mcp": {
+      "import": {
+        "types": "./dist/mcp/index.d.ts",
+        "default": "./dist/mcp/index.js"
+      },
+      "require": {
+        "types": "./dist/mcp/index.d.cts",
+        "default": "./dist/mcp/index.cjs"
+      }
+    },
+    "./edge": {
+      "import": {
+        "types": "./dist/edge/index.d.ts",
+        "worker": "./dist/edge/index.js",
+        "default": "./dist/edge/index.js"
+      },
+      "require": {
+        "types": "./dist/edge/index.d.cts",
+        "default": "./dist/edge/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "automend": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist coverage .tsbuildinfo",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src tests",
+    "lint:fix": "biome check --write src tests",
+    "format": "biome format --write src tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "publint": "publint",
+    "attw": "attw --pack --ignore-rules=no-resolution",
+    "size": "size-limit",
+    "smoke:dist": "node scripts/smoke-dist.mjs",
+    "prepack": "pnpm run build",
+    "verify": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build && pnpm run smoke:dist && pnpm run publint"
+  },
+  "peerDependencies": {
+    "@takk/agenticstash": ">=1.0.0",
+    "@takk/alkaline": ">=1.0.0",
+    "@takk/behavioralai": ">=1.0.0",
+    "@takk/gaptime": ">=1.0.0",
+    "@takk/keymesh": ">=1.0.0",
+    "@takk/krikos": ">=1.0.0",
+    "@takk/mcpcustoms": ">=1.0.0",
+    "@takk/modelchain": ">=1.0.0",
+    "@takk/noeticos": ">=1.0.0",
+    "@takk/racs": ">=1.0.0",
+    "@takk/tokenforecast": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@takk/agenticstash": {
+      "optional": true
+    },
+    "@takk/alkaline": {
+      "optional": true
+    },
+    "@takk/behavioralai": {
+      "optional": true
+    },
+    "@takk/gaptime": {
+      "optional": true
+    },
+    "@takk/keymesh": {
+      "optional": true
+    },
+    "@takk/krikos": {
+      "optional": true
+    },
+    "@takk/mcpcustoms": {
+      "optional": true
+    },
+    "@takk/modelchain": {
+      "optional": true
+    },
+    "@takk/noeticos": {
+      "optional": true
+    },
+    "@takk/racs": {
+      "optional": true
+    },
+    "@takk/tokenforecast": {
+      "optional": true
+    }
+  },
+  "packageManager": "pnpm@10.34.1",
+  "sideEffects": false,
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.3",
+    "@biomejs/biome": "^2.5.0",
+    "@size-limit/preset-small-lib": "^12.1.0",
+    "@types/node": "^25.9.3",
+    "@vitest/coverage-v8": "^4.1.9",
+    "publint": "^0.3.21",
+    "size-limit": "^12.1.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}

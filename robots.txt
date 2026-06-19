@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://automend.takk.ag/sitemap.xml

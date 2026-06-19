@@ -1,0 +1,46 @@
+@takk/automend
+Copyright 2026 David C Cavalcante
+
+This product includes software developed by David C Cavalcante
+(https://takk.ag, davcavalcante@proton.me / say@takk.ag).
+
+AutoMend is the auto-pilot recovery layer for Massive Intelligence (IM) agents
+and non-human entities (NHEs): a zero-runtime-dependency, TypeScript-first
+library for self-healing and drift recovery. It scores output confidence,
+detects ungrounded claims with GSAR-style typed grounding, monitors behavioral
+drift against a learned baseline, decides a recovery action, and records every
+step in a tamper-evident audit trail.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use the software in this repository except in compliance with the License.
+A copy of the License is in the LICENSE file at the root of this repository,
+and is also available at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+----------------------------------------------------------------------------
+THIRD-PARTY COMPONENTS
+----------------------------------------------------------------------------
+
+AutoMend has ZERO required runtime dependencies. The whole engine is built on
+the runtime's own standard library; the audit seal uses the Web Crypto API,
+not a third-party crypto package.
+
+Optional peer dependencies are sibling packages in the @takk family, resolved
+only when you bridge to them, each distributed under the Apache License,
+Version 2.0:
+
+  @takk/agenticstash, @takk/alkaline, @takk/behavioralai, @takk/gaptime,
+  @takk/keymesh, @takk/krikos, @takk/mcpcustoms, @takk/modelchain,
+  @takk/noeticos, @takk/racs, @takk/tokenforecast
+
+Development-only tooling (NOT shipped in the published package):
+
+  - tsup            (MIT)
+  - tsx             (MIT)
+  - vitest          (MIT)
+  - typescript      (Apache-2.0)
+  - @biomejs/biome  (MIT OR Apache-2.0)
+  - publint         (MIT)
+  - @arethetypeswrong/cli (MIT)
+  - size-limit      (MIT)

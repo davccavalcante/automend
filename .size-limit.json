@@ -1,0 +1,74 @@
+[
+  {
+    "name": "@takk/automend (ESM core)",
+    "path": "dist/index.js",
+    "limit": "12 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend (CJS core)",
+    "path": "dist/index.cjs",
+    "limit": "12 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/confidence",
+    "path": "dist/confidence/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/detectors",
+    "path": "dist/detectors/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/grounding",
+    "path": "dist/grounding/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/drift",
+    "path": "dist/drift/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/recovery",
+    "path": "dist/recovery/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/escalation",
+    "path": "dist/escalation/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/audit",
+    "path": "dist/audit/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/interceptors",
+    "path": "dist/interceptors/index.js",
+    "limit": "6 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/mcp",
+    "path": "dist/mcp/index.js",
+    "limit": "5 kB",
+    "brotli": true
+  },
+  {
+    "name": "@takk/automend/edge (ESM)",
+    "path": "dist/edge/index.js",
+    "limit": "12 kB",
+    "brotli": true
+  }
+]
